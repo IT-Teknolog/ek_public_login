@@ -1,0 +1,15 @@
+sti til service:
+/etc/systemd/system/ek_public_logon.service
+
+Sti til python fil:
+/home/pi/ek_public_logon.py
+
+
+Husk at give permissions:
+$ sudo chmod 744 /home/pi/ek_public_logon.py
+$ sudo chmod 664 /etc/systemd/system/ek_public_logon.service
+
+enable service:
+$ sudo systemctl daemon-reload
+$ sudo systemctl enable ek_public_logon.service
+

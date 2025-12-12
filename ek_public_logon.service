@@ -1,0 +1,15 @@
+[Unit]
+Description=Custom Python Service
+After=network-online.target
+Wants=network-online.target
+Conflicts=getty@tty1.service
+
+[Service]
+Type=simple
+User=pi
+ExecStart=/usr/bin/python3 /usr/local/bin/ek_public_logon.py
+Restart=always
+StandardInput=tty-force
+
+[Install]
+WantedBy=multi-user.target
